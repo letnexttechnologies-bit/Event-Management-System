@@ -1,0 +1,146 @@
+/* ================================
+   FOOTER (final client style)
+================================ */
+
+.footer {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 48px 0 18px; /* compact: small top + bottom spacing */
+  box-sizing: border-box;
+}
+
+/* Grid: brand + 3 columns (brand slightly wider) */
+.footer-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 32px;
+
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  column-gap: 64px;
+  align-items: center; /* center columns vertically (brand aligns with headings) */
+}
+
+/* Brand area */
+.footer-brand {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.footer-logo {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Brand text */
+.brand-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px;
+  line-height: 1;
+}
+
+.brand-desc {
+  margin: 0;
+  color: #b9c6d6;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Column titles & items */
+.footer-title {
+  font-size: 1.25rem;
+  color: #ffffff;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.footer-column p {
+  margin: 8px 0;
+  color: #cbd5e1;
+  font-size: 1.02rem;
+}
+
+/* Social column alignment */
+.social-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Social icons row (keeps icons grouped) */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* Social button boxes */
+.social-box {
+  width: 60px;
+  height: 44px;
+  border-radius: 10px;
+  background: #1e293b;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.12s ease;
+}
+
+.social-box:hover {
+  background: #2b3a4a;
+  transform: translateY(-3px);
+}
+
+/* bottom copyright */
+.footer-bottom {
+  max-width: 1300px;
+  margin: 22px auto 0;
+  padding: 16px 32px 8px;
+  color: #93a1b6;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.03);
+  font-size: 0.98rem;
+}
+
+/* responsive: stack columns */
+@media (max-width: 980px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    row-gap: 26px;
+    padding: 0 20px;
+  }
+
+  .footer-brand {
+    align-items: flex-start;
+  }
+  .social-column {
+    align-items: flex-start;
+  }
+
+  .footer-bottom {
+    padding-top: 12px;
+  }
+}

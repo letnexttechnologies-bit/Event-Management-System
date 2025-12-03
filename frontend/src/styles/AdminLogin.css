@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300&display=swap");
+
+/* Only affects Admin Login page */
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #111;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Animated Ring ONLY inside admin-login-container */
+.admin-login-container .ring {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-login-container .ring i {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #fff;
+  transition: 0.5s;
+}
+
+.admin-login-container .ring i:nth-child(1) {
+  border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+  animation: animate 6s linear infinite;
+}
+.admin-login-container .ring i:nth-child(2) {
+  border-radius: 41% 44% 56% 59%/38% 62% 63% 37%;
+  animation: animate 4s linear infinite;
+}
+.admin-login-container .ring i:nth-child(3) {
+  border-radius: 41% 44% 56% 59%/38% 62% 63% 37%;
+  animation: animate2 10s linear infinite;
+}
+
+.admin-login-container .ring:hover i {
+  border: 6px solid var(--clr);
+  filter: drop-shadow(0 0 20px var(--clr));
+}
+
+@keyframes animate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes animate2 {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* 🔥 Main Fix: Scope .login ONLY inside admin-login-container */
+.admin-login-container .login {
+  position: absolute;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 18px;
+}
+
+.admin-login-container .login h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* Input Box */
+.admin-login-container .input-group {
+  position: relative;
+  width: 100%;
+}
+
+.admin-login-container .input-group input {
+  width: 100%;
+  padding: 12px 18px 12px 40px;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  color: #fff;
+  outline: none;
+}
+
+.admin-login-container .input-icon {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  color: white;
+}
+
+.admin-login-container .input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Login Button */
+.admin-login-container .admin-login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  margin-top: 5px;
+  font-size: 1.1rem;
+  border-radius: 40px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff357a, #fff172);
+  font-weight: bold;
+}
+
+/* Forgot Password */
+.admin-login-container .forgot-text {
+  margin-top: 4px;
+}
+
+.admin-login-container .forgot-text a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.admin-login-container .forgot-text a:hover {
+  opacity: 1;
+}

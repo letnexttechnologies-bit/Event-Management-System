@@ -1,0 +1,263 @@
+/* =========================================
+   NAVBAR WRAPPER
+========================================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #ffffff, #faf9ff);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+/* =========================================
+   BASE STYLES (MOBILE-FIRST)
+   Default styles for smallest screens (< 480px)
+========================================= */
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  flex-wrap: wrap;
+}
+
+/* ---------- LEFT SIDE ---------- */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  background: linear-gradient(135deg, #6d28d9, #9333ea);
+  padding: 8px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* ---------- RIGHT SIDE ---------- */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  color: #374151;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #6d28d9;
+}
+
+/* Dashboard button */
+.dashboard-btn {
+  background: linear-gradient(90deg, #6d28d9, #9333ea);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  white-space: nowrap;
+}
+
+.dashboard-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(109, 40, 217, 0.3);
+}
+
+/* Login link */
+.nav-login {
+  color: #4338ca;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-login:hover {
+  color: #7c3aed;
+}
+
+/* =========================================
+   🔹 SMALL MOBILE: 481px and up
+   Slightly larger text, more breathing room
+========================================= */
+@media (min-width: 481px) {
+  .navbar-container {
+    padding: 12px 20px;
+  }
+
+  .logo-icon {
+    padding: 9px;
+  }
+
+  .logo-text {
+    font-size: 19px;
+  }
+
+  .navbar-right {
+    gap: 15px;
+  }
+
+  .dashboard-btn,
+  .nav-login {
+    font-size: 14px;
+    padding: 7px 14px;
+  }
+}
+
+/* =========================================
+   🔹 MEDIUM MOBILE: 601px and up
+   Enhanced spacing and sizing
+========================================= */
+@media (min-width: 601px) {
+  .navbar-container {
+    padding: 12px 24px;
+  }
+
+  .navbar-left {
+    gap: 10px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+
+  .navbar-right {
+    gap: 18px;
+  }
+
+  .dashboard-btn,
+  .nav-login {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   🔹 LARGE MOBILE / PHABLET: 768px and up
+   Transitioning to tablet-like layout
+========================================= */
+@media (min-width: 768px) {
+  .navbar-container {
+    padding: 14px 30px;
+  }
+
+  .logo-icon {
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .logo-text {
+    font-size: 21px;
+  }
+
+  .navbar-right {
+    gap: 20px;
+  }
+
+  .dashboard-btn,
+  .nav-login {
+    font-size: 15px;
+    padding: 8px 16px;
+  }
+
+  .dashboard-btn {
+    border-radius: 12px;
+  }
+}
+
+/* =========================================
+   🔹 TABLET: 1025px and up
+   Full tablet experience with generous spacing
+========================================= */
+@media (min-width: 1025px) {
+  .navbar-container {
+    padding: 14px 40px;
+  }
+
+  .logo-text {
+    font-size: 22px;
+  }
+
+  .navbar-right {
+    gap: 25px;
+  }
+
+  .dashboard-btn,
+  .nav-login {
+    font-size: 15px;
+    padding: 8px 18px;
+  }
+}
+
+/* =========================================
+   🔹 LAPTOP / DESKTOP: 1441px and up
+   Maximum spacing and sizing for large screens
+========================================= */
+@media (min-width: 1441px) {
+  .navbar-container {
+    padding: 14px 60px;
+  }
+
+  .navbar-right {
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   📱 EXTRA SMALL MOBILE — Make Navbar Smaller (<480px)
+========================================= */
+@media (max-width: 480px) {
+  .navbar-container {
+    padding: 6px 12px; /* reduces navbar height */
+  }
+
+  .logo-icon {
+    padding: 5px; /* smaller icon box */
+    border-radius: 8px;
+  }
+
+  .logo-icon svg {
+    width: 16px;
+    height: 16px; /* smaller calendar icon */
+  }
+
+  .logo-text {
+    font-size: 15px; /* reduces brand text */
+  }
+
+  .navbar-right {
+    gap: 8px; /* tighter spacing */
+  }
+
+  .dashboard-btn {
+    padding: 5px 10px; /* smaller button */
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .nav-login {
+    font-size: 12px; /* smaller login text */
+  }
+}
